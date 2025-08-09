@@ -1,0 +1,84 @@
+version: '3.8'
+
+services:
+  # ROP Reporting Application
+  rop-reporting:
+    build: .
+    container_name: rop-reporting-app
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+      - DB_USER=${DB_USER:-majid_alhabsi2}
+      - DB_PASSWORD=${DB_PASSWORD:-4mf1iwhcplQLEGkRTBOv}
+      - PG_HOST=${PG_HOST:-postgres}
+      - PG_PORT=${PG_PORT:-5432}
+      - PG_DATABASE=${PG_DATABASE:-datamart}
+      - PG_USER=${PG_USER:-majid_alhabsi2}
+      - PG_PASSWORD=${PG_PASSWORD:-4mf1iwhcplQLEGkRTBOv}
+      - PG_SSL=false
+    volumes:
+      - ./logs:/app/logs
+      - ./uploads:/app/uploads
+      - ./config:/app/config
+    depends_on:
+      - postgres
+      - redis
+    restart: unless-stopped
+    networks:
+      - rop-network
+
+  # PostgreSQL Database
+  postgres:
+    image: postgres:15-alpine
+    container_name: rop-postgres
+    environment:
+      - POSTGRES_DB=${PG_DATABASE:-datamart}
+      - POSTGRES_USER=${PG_USER:-majid_alhabsi2}
+      - POSTGRES_PASSWORD=${PG_PASSWORD:-4mf1iwhcplQLEGkRTBOv}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./init-db.sql:/docker-entrypoint-initdb.d/init-db.sql
+    ports:
+      - "5432:5432"
+    restart: unless-stopped
+    networks:
+      - rop-network
+
+  # Redis for caching and sessions
+  redis:
+    image: redis:7-alpine
+    container_name: rop-redis
+    command: redis-server --appendonly yes
+    volumes:
+      - redis_data:/data
+    ports:
+      - "6379:6379"
+    restart: unless-stopped
+    networks:
+      - rop-network
+
+  # Nginx Reverse Proxy
+  nginx:
+    image: nginx:alpine
+    container_name: rop-nginx
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./nginx.conf:/etc/nginx/nginx.conf:ro
+      - ./ssl:/etc/nginx/ssl:ro
+    depends_on:
+      - rop-reporting
+    restart: unless-stopped
+    networks:
+      - rop-network
+
+volumes:
+  postgres_data:
+  redis_data:
+
+networks:
+  rop-network:
+    driver: bridge
