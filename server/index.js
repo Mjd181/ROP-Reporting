@@ -6,7 +6,10 @@ const path = require('path');
 const multer = require('multer');
 const XLSX = require('xlsx');
 
+
 require('dotenv').config();
+const dns = require('dns').promises;
+const net = require('net');
 
 const app = express();
 const PORT = process.env.PORT || 3001;
@@ -54,16 +57,17 @@ const sqlServerConfig = {
 
 const postgresConfig = {
   host: process.env.PG_HOST || '10.14.25.100',
-  port: process.env.PG_PORT || 30002,
+  port: Number(process.env.PG_PORT) || 5432,
   database: process.env.PG_DATABASE || 'datamart',
   user: process.env.PG_USER,
   password: process.env.PG_PASSWORD,
-  ssl: process.env.PG_SSL === 'true' ? { rejectUnauthorized: false } : false,
+  ssl: /^(true|1|yes|on)$/i.test(String(process.env.PG_SSL || '')) ? { rejectUnauthorized: false } : false,
   max: 20, // Maximum number of clients in the pool
   idleTimeoutMillis: 30000,
   connectionTimeoutMillis: 30000, // Increased timeout to 30 seconds
   query_timeout: 60000, // Query timeout to 60 seconds
   statement_timeout: 60000, // Statement timeout to 60 seconds
+  application_name: process.env.PG_APP_NAME || 'rop-reporting',
 };
 
 // Database connection pools
@@ -82,17 +86,26 @@ async function connectSQLServer() {
   }
 }
 
-async function connectPostgreSQL() {
+async function connectPostgreSQL(retries = 3) {
   try {
+    if (postgresPool) {
+      await postgresPool.end().catch(() => {});
+      postgresPool = null;
+    }
     postgresPool = new Pool(postgresConfig);
-    // Test the connection
     const client = await postgresPool.connect();
-    await client.query('SELECT NOW()');
+    const test = await client.query('SELECT NOW() as now, version()');
     client.release();
-    console.log('✅ Connected to PostgreSQL/Greenplum database');
+    console.log(`✅ Connected to PostgreSQL/Greenplum at ${postgresConfig.host}:${postgresConfig.port} - ${test.rows[0].version}`);
     return true;
   } catch (err) {
-    console.error('❌ PostgreSQL connection failed:', err.message);
+    console.error(`❌ PostgreSQL/Greenplum connection failed to ${postgresConfig.host}:${postgresConfig.port} [code=${err.code || 'unknown'}]: ${err.message}`);
+    if (retries > 0) {
+      const wait = (4 - retries) * 1000;
+      console.log(`↻ Retrying in ${wait}ms... (${retries} retries left)`);
+      await new Promise(r => setTimeout(r, wait));
+      return connectPostgreSQL(retries - 1);
+    }
     return false;
   }
 }
@@ -123,6 +136,23 @@ async function connectDB() {
   }
   
   console.log(`🎯 Active database: ${activeDatabase}`);
+}
+
+// Lightweight TCP probe for diagnostics
+function probeTcp(host, port, timeout = 3000) {
+  return new Promise(resolve => {
+    const socket = net.createConnection({ host, port });
+    let settled = false;
+    const done = (ok, reason) => {
+      if (settled) return;
+      settled = true;
+      try { socket.destroy(); } catch {}
+      resolve({ ok, reason });
+    };
+    socket.setTimeout(timeout, () => done(false, 'timeout'));
+    socket.on('connect', () => done(true));
+    socket.on('error', (err) => done(false, err.code || err.message));
+  });
 }
 
 // Generate mock CDR records function
@@ -332,6 +362,83 @@ app.get('/api/database/status', authenticateToken, async (req, res) => {
   }
 });
 
+
+// Diagnostics endpoint for Postgres/Greenplum connectivity
+app.get('/api/database/diagnostics', authenticateToken, async (req, res) => {
+  try {
+    const host = postgresConfig.host;
+    const port = postgresConfig.port;
+    const diag = {
+      activeDatabase,
+      postgres: {
+        host,
+        port,
+        ssl: !!postgresConfig.ssl,
+        user_set: !!postgresConfig.user,
+        database: postgresConfig.database,
+        application_name: postgresConfig.application_name || null
+      }
+    };
+
+    try {
+      const lookup = await dns.lookup(host);
+      diag.postgres.dns = { address: lookup.address, family: lookup.family };
+    } catch (e) {
+      diag.postgres.dns = { error: e.code || e.message };
+    }
+
+    diag.postgres.tcp = await probeTcp(host, port);
+
+    if (postgresPool) {
+      try {
+        const client = await postgresPool.connect();
+        const info = await client.query('SELECT current_database() AS db, current_user AS usr');
+        client.release();
+        diag.postgres.sql = { ok: true, ...info.rows[0] };
+      } catch (e) {
+        diag.postgres.sql = { ok: false, code: e.code, message: e.message };
+      }
+    } else {
+      diag.postgres.sql = { ok: false, message: 'pool not initialized' };
+    }
+
+    res.json(diag);
+  } catch (err) {
+    res.status(500).json({ error: 'Diagnostics failed', message: err.message });
+  }
+});
+
+// Greenplum/PostgreSQL info endpoint
+app.get('/api/database/greenplum/info', authenticateToken, async (req, res) => {
+  try {
+    if (!postgresPool) return res.status(503).json({ error: 'PostgreSQL/Greenplum not connected' });
+    const client = await postgresPool.connect();
+    const info = {};
+    try {
+      const v = await client.query('SELECT version()');
+      info.version = v.rows[0].version;
+    } catch (e) {
+      info.version = { error: e.code || e.message };
+    }
+    try {
+      const r = await client.query("SELECT current_setting('gp_role', true) AS gp_role");
+      info.gp_role = r.rows[0] ? r.rows[0].gp_role : null;
+    } catch (e) {
+      info.gp_role = { error: e.code || e.message };
+    }
+    try {
+      const seg = await client.query('SELECT content, role, preferred_role, address, port FROM gp_segment_configuration LIMIT 10');
+      info.gp_segment_configuration = seg.rows;
+    } catch (e) {
+      info.gp_segment_configuration = { error: e.code || e.message };
+    }
+    client.release();
+    res.json(info);
+  } catch (err) {
+    res.status(500).json({ error: 'Failed to fetch Greenplum info', message: err.message });
+  }
+});
+
 app.post('/api/database/switch', authenticateToken, async (req, res) => {
   try {
     const { database } = req.body;
@@ -417,7 +524,7 @@ app.post('/api/database/config', authenticateToken, async (req, res) => {
           host: sqlServerConfig.server,
           port: sqlServerConfig.port,
           database: sqlServerConfig.database,
-          user: sqlServerConfig.user
+          user: sqlServerConfig.user ? '***' : null
         }
       });
     } else if (database === 'postgresql') {
@@ -428,7 +535,7 @@ app.post('/api/database/config', authenticateToken, async (req, res) => {
         database: config.database || postgresConfig.database,
         user: config.user || postgresConfig.user,
         password: config.password || postgresConfig.password,
-        ssl: config.ssl === 'true' ? { rejectUnauthorized: false } : false
+        ssl: /^(true|1|yes|on)$/i.test(String(config.ssl)) ? { rejectUnauthorized: false } : false
       });
       
       // Close existing connection if any
@@ -447,7 +554,7 @@ app.post('/api/database/config', authenticateToken, async (req, res) => {
           host: postgresConfig.host,
           port: postgresConfig.port,
           database: postgresConfig.database,
-          user: postgresConfig.user
+          user: postgresConfig.user ? '***' : null
         }
       });
     } else {
@@ -2386,36 +2493,4 @@ app.get('/api/search/msisdn', authenticateToken, async (req, res) => {
         results: results,
         summary: {
           totalResults: Object.values(results).reduce((sum, arr) => sum + arr.length, 0),
-          dataTypes: Object.keys(results),
-          recordCounts: Object.fromEntries(
-            Object.entries(results).map(([key, value]) => [key, value.length])
-          )
-        }
-      });
-
-    } catch (dbError) {
-      console.error(`${activeDatabase.toUpperCase()} MSISDN search error:`, dbError);
-      logActivity('SYSTEM_ERROR', `MSISDN search failed: ${dbError.message}`, req.user?.username || 'unknown', req.ip);
-      res.status(500).json({ 
-        error: 'Database search failed',
-        details: dbError.message
-      });
-    }
-
-  } catch (error) {
-    console.error('Error in MSISDN search endpoint:', error);
-    res.status(500).json({ error: 'Failed to perform MSISDN search' });
-  }
-});
-
-// Error handling middleware
-app.use((err, req, res, next) => {
-  console.error(err.stack);
-  res.status(500).json({ error: 'Something went wrong!' });
-});
-
-// Start server
-app.listen(PORT, () => {
-  console.log(`Server running on port ${PORT}`);
-  console.log(`DataMart configured at ${sqlServerConfig.server}:${sqlServerConfig.port}`);
-});
+  <truncated__content/>
