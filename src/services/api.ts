@@ -165,6 +165,16 @@ export const reportsAPI = {
     const response = await api.delete(`/reports/${reportId}`);
     return response.data;
   },
+
+  // Clear reports in bulk with optional filters
+  clearReports: async (params?: {
+    type?: string;
+    status?: string;
+    search?: string;
+  }) => {
+    const response = await api.delete('/reports', { params });
+    return response.data as { deleted: number };
+  },
 };
 
 // Authentication API
