@@ -1,0 +1,15 @@
+node_modules
+# dependencies & caches
+node_modules/
+.cache/
+npm-debug.log*
+yarn-*.log
+pnpm-debug.log*
+# builds
+dist/
+build/
+coverage/
+# OS / env
+.DS_Store
+.env
+.env.*

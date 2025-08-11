@@ -1,0 +1,16 @@
+{
+  "active": "greenplum_prod",
+  "profiles": [
+    {
+      "id": "greenplum_prod",
+      "name": "Greenplum Production",
+      "type": "greenplum",
+      "host": "10.14.25.100",
+      "port": 30002,
+      "database": "datamart",
+      "user": "majid_alhabsi2",
+      "password": "4mf1iwhcplQLEGkRTBOv",
+      "ssl": false
+    }
+  ]
+}
