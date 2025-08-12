@@ -2492,5 +2492,31 @@ app.get('/api/search/msisdn', authenticateToken, async (req, res) => {
         timestamp: new Date().toISOString(),
         results: results,
         summary: {
-          totalResults: Object.values(results).reduce((sum, arr) => sum + arr.length, 0),
-  <truncated__content/>
+          totalResults: Object.values(results).reduce((sum, arr) => sum + (Array.isArray(arr) ? arr.length : 0), 0),
+          resultTypes: Object.keys(results),
+          countsByType: Object.fromEntries(Object.entries(results).map(([key, arr]) => [key, Array.isArray(arr) ? arr.length : 0]))
+        }
+      });
+    } catch (err) {
+      console.error('Error performing MSISDN search:', err);
+      res.status(500).json({ error: 'Failed to perform MSISDN search' });
+    }
+  } catch (routeErr) {
+    console.error('Error in /api/search/msisdn route:', routeErr);
+    res.status(500).json({ error: 'Failed to process MSISDN search request' });
+  }
+});
+
+// Serve static UI from build output in server/public
+app.use(express.static(path.join(__dirname, 'public')));
+
+// SPA fallback to index.html for non-API routes
+app.get('*', (req, res) => {
+  const indexPath = path.join(__dirname, 'public', 'index.html');
+  res.sendFile(indexPath);
+});
+
+// Start the HTTP server
+app.listen(PORT, () => {
+  console.log(`🚀 Server listening on port ${PORT}`);
+});
