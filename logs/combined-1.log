@@ -1,0 +1,452 @@
+/workspace/server/index.js:2496
+  <truncated__content/>
+  ^
+
+SyntaxError: Unexpected token '<'
+    at wrapSafe (node:internal/modules/cjs/loader:1662:18)
+    at Module._compile (node:internal/modules/cjs/loader:1704:20)
+    at Object..js (node:internal/modules/cjs/loader:1895:10)
+    at Module.load (node:internal/modules/cjs/loader:1465:32)
+    at Function._load (node:internal/modules/cjs/loader:1282:12)
+    at /home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/lib/ProcessContainer.js:292:27
+    at wrapper (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/async/internal/once.js:12:16)
+    at next (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/async/waterfall.js:96:20)
+    at /home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/async/internal/onlyOnce.js:12:16
+    at WriteStream.<anonymous> (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/lib/Utility.js:186:13)
+/workspace/server/index.js:2496
+  <truncated__content/>
+  ^
+
+SyntaxError: Unexpected token '<'
+    at wrapSafe (node:internal/modules/cjs/loader:1662:18)
+    at Module._compile (node:internal/modules/cjs/loader:1704:20)
+    at Object..js (node:internal/modules/cjs/loader:1895:10)
+    at Module.load (node:internal/modules/cjs/loader:1465:32)
+    at Function._load (node:internal/modules/cjs/loader:1282:12)
+    at /home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/lib/ProcessContainer.js:292:27
+    at wrapper (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/async/internal/once.js:12:16)
+    at next (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/async/waterfall.js:96:20)
+    at /home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/async/internal/onlyOnce.js:12:16
+    at WriteStream.<anonymous> (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/lib/Utility.js:186:13)
+/workspace/server/index.js:2496
+  <truncated__content/>
+  ^
+
+SyntaxError: Unexpected token '<'
+    at wrapSafe (node:internal/modules/cjs/loader:1662:18)
+    at Module._compile (node:internal/modules/cjs/loader:1704:20)
+    at Object..js (node:internal/modules/cjs/loader:1895:10)
+    at Module.load (node:internal/modules/cjs/loader:1465:32)
+    at Function._load (node:internal/modules/cjs/loader:1282:12)
+    at /home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/lib/ProcessContainer.js:292:27
+    at wrapper (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/async/internal/once.js:12:16)
+    at next (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/async/waterfall.js:96:20)
+    at /home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/async/internal/onlyOnce.js:12:16
+    at WriteStream.<anonymous> (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/lib/Utility.js:186:13)
+/workspace/server/index.js:2496
+  <truncated__content/>
+  ^
+
+SyntaxError: Unexpected token '<'
+    at wrapSafe (node:internal/modules/cjs/loader:1662:18)
+    at Module._compile (node:internal/modules/cjs/loader:1704:20)
+    at Object..js (node:internal/modules/cjs/loader:1895:10)
+    at Module.load (node:internal/modules/cjs/loader:1465:32)
+    at Function._load (node:internal/modules/cjs/loader:1282:12)
+    at /home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/lib/ProcessContainer.js:292:27
+    at wrapper (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/async/internal/once.js:12:16)
+    at next (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/async/waterfall.js:96:20)
+    at /home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/async/internal/onlyOnce.js:12:16
+    at WriteStream.<anonymous> (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/lib/Utility.js:186:13)
+/workspace/server/index.js:2496
+  <truncated__content/>
+  ^
+
+SyntaxError: Unexpected token '<'
+    at wrapSafe (node:internal/modules/cjs/loader:1662:18)
+    at Module._compile (node:internal/modules/cjs/loader:1704:20)
+    at Object..js (node:internal/modules/cjs/loader:1895:10)
+    at Module.load (node:internal/modules/cjs/loader:1465:32)
+    at Function._load (node:internal/modules/cjs/loader:1282:12)
+    at /home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/lib/ProcessContainer.js:292:27
+    at wrapper (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/async/internal/once.js:12:16)
+    at next (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/async/waterfall.js:96:20)
+    at /home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/async/internal/onlyOnce.js:12:16
+    at WriteStream.<anonymous> (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/lib/Utility.js:186:13)
+/workspace/server/index.js:2496
+  <truncated__content/>
+  ^
+
+SyntaxError: Unexpected token '<'
+    at wrapSafe (node:internal/modules/cjs/loader:1662:18)
+    at Module._compile (node:internal/modules/cjs/loader:1704:20)
+    at Object..js (node:internal/modules/cjs/loader:1895:10)
+    at Module.load (node:internal/modules/cjs/loader:1465:32)
+    at Function._load (node:internal/modules/cjs/loader:1282:12)
+    at /home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/lib/ProcessContainer.js:292:27
+    at wrapper (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/async/internal/once.js:12:16)
+    at next (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/async/waterfall.js:96:20)
+    at /home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/async/internal/onlyOnce.js:12:16
+    at WriteStream.<anonymous> (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/lib/Utility.js:186:13)
+/workspace/server/index.js:2496
+  <truncated__content/>
+  ^
+
+SyntaxError: Unexpected token '<'
+    at wrapSafe (node:internal/modules/cjs/loader:1662:18)
+    at Module._compile (node:internal/modules/cjs/loader:1704:20)
+    at Object..js (node:internal/modules/cjs/loader:1895:10)
+    at Module.load (node:internal/modules/cjs/loader:1465:32)
+    at Function._load (node:internal/modules/cjs/loader:1282:12)
+    at /home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/lib/ProcessContainer.js:292:27
+    at wrapper (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/async/internal/once.js:12:16)
+    at next (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/async/waterfall.js:96:20)
+    at /home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/async/internal/onlyOnce.js:12:16
+    at WriteStream.<anonymous> (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/lib/Utility.js:186:13)
+/workspace/server/index.js:2496
+  <truncated__content/>
+  ^
+
+SyntaxError: Unexpected token '<'
+    at wrapSafe (node:internal/modules/cjs/loader:1662:18)
+    at Module._compile (node:internal/modules/cjs/loader:1704:20)
+    at Object..js (node:internal/modules/cjs/loader:1895:10)
+    at Module.load (node:internal/modules/cjs/loader:1465:32)
+    at Function._load (node:internal/modules/cjs/loader:1282:12)
+    at /home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/lib/ProcessContainer.js:292:27
+    at wrapper (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/async/internal/once.js:12:16)
+    at next (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/async/waterfall.js:96:20)
+    at /home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/async/internal/onlyOnce.js:12:16
+    at WriteStream.<anonymous> (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/lib/Utility.js:186:13)
+/workspace/server/index.js:2496
+  <truncated__content/>
+  ^
+
+SyntaxError: Unexpected token '<'
+    at wrapSafe (node:internal/modules/cjs/loader:1662:18)
+    at Module._compile (node:internal/modules/cjs/loader:1704:20)
+    at Object..js (node:internal/modules/cjs/loader:1895:10)
+    at Module.load (node:internal/modules/cjs/loader:1465:32)
+    at Function._load (node:internal/modules/cjs/loader:1282:12)
+    at /home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/lib/ProcessContainer.js:292:27
+    at wrapper (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/async/internal/once.js:12:16)
+    at next (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/async/waterfall.js:96:20)
+    at /home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/async/internal/onlyOnce.js:12:16
+    at WriteStream.<anonymous> (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/lib/Utility.js:186:13)
+/workspace/server/index.js:2496
+  <truncated__content/>
+  ^
+
+SyntaxError: Unexpected token '<'
+    at wrapSafe (node:internal/modules/cjs/loader:1662:18)
+    at Module._compile (node:internal/modules/cjs/loader:1704:20)
+    at Object..js (node:internal/modules/cjs/loader:1895:10)
+    at Module.load (node:internal/modules/cjs/loader:1465:32)
+    at Function._load (node:internal/modules/cjs/loader:1282:12)
+    at /home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/lib/ProcessContainer.js:292:27
+    at wrapper (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/async/internal/once.js:12:16)
+    at next (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/async/waterfall.js:96:20)
+    at /home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/async/internal/onlyOnce.js:12:16
+    at WriteStream.<anonymous> (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/lib/Utility.js:186:13)
+/workspace/server/index.js:2497
+  <truncated__content/>
+  ^
+
+SyntaxError: Unexpected token '<'
+    at wrapSafe (node:internal/modules/cjs/loader:1662:18)
+    at Module._compile (node:internal/modules/cjs/loader:1704:20)
+    at Object..js (node:internal/modules/cjs/loader:1895:10)
+    at Module.load (node:internal/modules/cjs/loader:1465:32)
+    at Function._load (node:internal/modules/cjs/loader:1282:12)
+    at /home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/lib/ProcessContainer.js:292:27
+    at wrapper (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/async/internal/once.js:12:16)
+    at next (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/async/waterfall.js:96:20)
+    at /home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/async/internal/onlyOnce.js:12:16
+    at WriteStream.<anonymous> (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/lib/Utility.js:186:13)
+/workspace/server/index.js:2497
+  <truncated__content/>
+  ^
+
+SyntaxError: Unexpected token '<'
+    at wrapSafe (node:internal/modules/cjs/loader:1662:18)
+    at Module._compile (node:internal/modules/cjs/loader:1704:20)
+    at Object..js (node:internal/modules/cjs/loader:1895:10)
+    at Module.load (node:internal/modules/cjs/loader:1465:32)
+    at Function._load (node:internal/modules/cjs/loader:1282:12)
+    at /home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/lib/ProcessContainer.js:292:27
+    at wrapper (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/async/internal/once.js:12:16)
+    at next (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/async/waterfall.js:96:20)
+    at /home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/async/internal/onlyOnce.js:12:16
+    at WriteStream.<anonymous> (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/lib/Utility.js:186:13)
+/workspace/server/index.js:2497
+  <truncated__content/>
+  ^
+
+SyntaxError: Unexpected token '<'
+    at wrapSafe (node:internal/modules/cjs/loader:1662:18)
+    at Module._compile (node:internal/modules/cjs/loader:1704:20)
+    at Object..js (node:internal/modules/cjs/loader:1895:10)
+    at Module.load (node:internal/modules/cjs/loader:1465:32)
+    at Function._load (node:internal/modules/cjs/loader:1282:12)
+    at /home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/lib/ProcessContainer.js:292:27
+    at wrapper (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/async/internal/once.js:12:16)
+    at next (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/async/waterfall.js:96:20)
+    at /home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/async/internal/onlyOnce.js:12:16
+    at WriteStream.<anonymous> (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/lib/Utility.js:186:13)
+/workspace/server/index.js:2497
+  <truncated__content/>
+  ^
+
+SyntaxError: Unexpected token '<'
+    at wrapSafe (node:internal/modules/cjs/loader:1662:18)
+    at Module._compile (node:internal/modules/cjs/loader:1704:20)
+    at Object..js (node:internal/modules/cjs/loader:1895:10)
+    at Module.load (node:internal/modules/cjs/loader:1465:32)
+    at Function._load (node:internal/modules/cjs/loader:1282:12)
+    at /home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/lib/ProcessContainer.js:292:27
+    at wrapper (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/async/internal/once.js:12:16)
+    at next (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/async/waterfall.js:96:20)
+    at /home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/async/internal/onlyOnce.js:12:16
+    at WriteStream.<anonymous> (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/lib/Utility.js:186:13)
+/workspace/server/index.js:2497
+  <truncated__content/>
+  ^
+
+SyntaxError: Unexpected token '<'
+    at wrapSafe (node:internal/modules/cjs/loader:1662:18)
+    at Module._compile (node:internal/modules/cjs/loader:1704:20)
+    at Object..js (node:internal/modules/cjs/loader:1895:10)
+    at Module.load (node:internal/modules/cjs/loader:1465:32)
+    at Function._load (node:internal/modules/cjs/loader:1282:12)
+    at /home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/lib/ProcessContainer.js:292:27
+    at wrapper (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/async/internal/once.js:12:16)
+    at next (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/async/waterfall.js:96:20)
+    at /home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/async/internal/onlyOnce.js:12:16
+    at WriteStream.<anonymous> (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/lib/Utility.js:186:13)
+/workspace/server/index.js:2497
+  <truncated__content/>
+  ^
+
+SyntaxError: Unexpected token '<'
+    at wrapSafe (node:internal/modules/cjs/loader:1662:18)
+    at Module._compile (node:internal/modules/cjs/loader:1704:20)
+    at Object..js (node:internal/modules/cjs/loader:1895:10)
+    at Module.load (node:internal/modules/cjs/loader:1465:32)
+    at Function._load (node:internal/modules/cjs/loader:1282:12)
+    at /home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/lib/ProcessContainer.js:292:27
+    at wrapper (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/async/internal/once.js:12:16)
+    at next (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/async/waterfall.js:96:20)
+    at /home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/async/internal/onlyOnce.js:12:16
+    at WriteStream.<anonymous> (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/lib/Utility.js:186:13)
+/workspace/server/index.js:2497
+  <truncated__content/>
+  ^
+
+SyntaxError: Unexpected token '<'
+    at wrapSafe (node:internal/modules/cjs/loader:1662:18)
+    at Module._compile (node:internal/modules/cjs/loader:1704:20)
+    at Object..js (node:internal/modules/cjs/loader:1895:10)
+    at Module.load (node:internal/modules/cjs/loader:1465:32)
+    at Function._load (node:internal/modules/cjs/loader:1282:12)
+    at /home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/lib/ProcessContainer.js:292:27
+    at wrapper (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/async/internal/once.js:12:16)
+    at next (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/async/waterfall.js:96:20)
+    at /home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/async/internal/onlyOnce.js:12:16
+    at WriteStream.<anonymous> (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/lib/Utility.js:186:13)
+/workspace/server/index.js:2497
+  <truncated__content/>
+  ^
+
+SyntaxError: Unexpected token '<'
+    at wrapSafe (node:internal/modules/cjs/loader:1662:18)
+    at Module._compile (node:internal/modules/cjs/loader:1704:20)
+    at Object..js (node:internal/modules/cjs/loader:1895:10)
+    at Module.load (node:internal/modules/cjs/loader:1465:32)
+    at Function._load (node:internal/modules/cjs/loader:1282:12)
+    at /home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/lib/ProcessContainer.js:292:27
+    at wrapper (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/async/internal/once.js:12:16)
+    at next (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/async/waterfall.js:96:20)
+    at /home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/async/internal/onlyOnce.js:12:16
+    at WriteStream.<anonymous> (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/lib/Utility.js:186:13)
+/workspace/server/index.js:2497
+  <truncated__content/>
+  ^
+
+SyntaxError: Unexpected token '<'
+    at wrapSafe (node:internal/modules/cjs/loader:1662:18)
+    at Module._compile (node:internal/modules/cjs/loader:1704:20)
+    at Object..js (node:internal/modules/cjs/loader:1895:10)
+    at Module.load (node:internal/modules/cjs/loader:1465:32)
+    at Function._load (node:internal/modules/cjs/loader:1282:12)
+    at /home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/lib/ProcessContainer.js:292:27
+    at wrapper (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/async/internal/once.js:12:16)
+    at next (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/async/waterfall.js:96:20)
+    at /home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/async/internal/onlyOnce.js:12:16
+    at WriteStream.<anonymous> (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/lib/Utility.js:186:13)
+/workspace/server/index.js:2497
+  <truncated__content/>
+  ^
+
+SyntaxError: Unexpected token '<'
+    at wrapSafe (node:internal/modules/cjs/loader:1662:18)
+    at Module._compile (node:internal/modules/cjs/loader:1704:20)
+    at Object..js (node:internal/modules/cjs/loader:1895:10)
+    at Module.load (node:internal/modules/cjs/loader:1465:32)
+    at Function._load (node:internal/modules/cjs/loader:1282:12)
+    at /home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/lib/ProcessContainer.js:292:27
+    at wrapper (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/async/internal/once.js:12:16)
+    at next (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/async/waterfall.js:96:20)
+    at /home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/async/internal/onlyOnce.js:12:16
+    at WriteStream.<anonymous> (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/lib/Utility.js:186:13)
+/workspace/server/index.js:2497
+  <truncated__content/>
+  ^
+
+SyntaxError: Unexpected token '<'
+    at wrapSafe (node:internal/modules/cjs/loader:1662:18)
+    at Module._compile (node:internal/modules/cjs/loader:1704:20)
+    at Object..js (node:internal/modules/cjs/loader:1895:10)
+    at Module.load (node:internal/modules/cjs/loader:1465:32)
+    at Function._load (node:internal/modules/cjs/loader:1282:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1487:12)
+    at Hook._require.Module.require (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/require-in-the-middle/index.js:101:39)
+    at require (node:internal/modules/helpers:135:16)
+/workspace/server/index.js:2497
+  <truncated__content/>
+  ^
+
+SyntaxError: Unexpected token '<'
+    at wrapSafe (node:internal/modules/cjs/loader:1662:18)
+    at Module._compile (node:internal/modules/cjs/loader:1704:20)
+    at Object..js (node:internal/modules/cjs/loader:1895:10)
+    at Module.load (node:internal/modules/cjs/loader:1465:32)
+    at Function._load (node:internal/modules/cjs/loader:1282:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1487:12)
+    at Hook._require.Module.require (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/require-in-the-middle/index.js:101:39)
+    at require (node:internal/modules/helpers:135:16)
+/workspace/server/index.js:2497
+  <truncated__content/>
+  ^
+
+SyntaxError: Unexpected token '<'
+    at wrapSafe (node:internal/modules/cjs/loader:1662:18)
+    at Module._compile (node:internal/modules/cjs/loader:1704:20)
+    at Object..js (node:internal/modules/cjs/loader:1895:10)
+    at Module.load (node:internal/modules/cjs/loader:1465:32)
+    at Function._load (node:internal/modules/cjs/loader:1282:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1487:12)
+    at Hook._require.Module.require (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/require-in-the-middle/index.js:101:39)
+    at require (node:internal/modules/helpers:135:16)
+/workspace/server/index.js:2497
+  <truncated__content/>
+  ^
+
+SyntaxError: Unexpected token '<'
+    at wrapSafe (node:internal/modules/cjs/loader:1662:18)
+    at Module._compile (node:internal/modules/cjs/loader:1704:20)
+    at Object..js (node:internal/modules/cjs/loader:1895:10)
+    at Module.load (node:internal/modules/cjs/loader:1465:32)
+    at Function._load (node:internal/modules/cjs/loader:1282:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1487:12)
+    at Hook._require.Module.require (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/require-in-the-middle/index.js:101:39)
+    at require (node:internal/modules/helpers:135:16)
+/workspace/server/index.js:2497
+  <truncated__content/>
+  ^
+
+SyntaxError: Unexpected token '<'
+    at wrapSafe (node:internal/modules/cjs/loader:1662:18)
+    at Module._compile (node:internal/modules/cjs/loader:1704:20)
+    at Object..js (node:internal/modules/cjs/loader:1895:10)
+    at Module.load (node:internal/modules/cjs/loader:1465:32)
+    at Function._load (node:internal/modules/cjs/loader:1282:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1487:12)
+    at Hook._require.Module.require (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/require-in-the-middle/index.js:101:39)
+    at require (node:internal/modules/helpers:135:16)
+/workspace/server/index.js:2497
+  <truncated__content/>
+  ^
+
+SyntaxError: Unexpected token '<'
+    at wrapSafe (node:internal/modules/cjs/loader:1662:18)
+    at Module._compile (node:internal/modules/cjs/loader:1704:20)
+    at Object..js (node:internal/modules/cjs/loader:1895:10)
+    at Module.load (node:internal/modules/cjs/loader:1465:32)
+    at Function._load (node:internal/modules/cjs/loader:1282:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1487:12)
+    at Hook._require.Module.require (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/require-in-the-middle/index.js:101:39)
+    at require (node:internal/modules/helpers:135:16)
+/workspace/server/index.js:2497
+  <truncated__content/>
+  ^
+
+SyntaxError: Unexpected token '<'
+    at wrapSafe (node:internal/modules/cjs/loader:1662:18)
+    at Module._compile (node:internal/modules/cjs/loader:1704:20)
+    at Object..js (node:internal/modules/cjs/loader:1895:10)
+    at Module.load (node:internal/modules/cjs/loader:1465:32)
+    at Function._load (node:internal/modules/cjs/loader:1282:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1487:12)
+    at Hook._require.Module.require (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/require-in-the-middle/index.js:101:39)
+    at require (node:internal/modules/helpers:135:16)
+/workspace/server/index.js:2497
+  <truncated__content/>
+  ^
+
+SyntaxError: Unexpected token '<'
+    at wrapSafe (node:internal/modules/cjs/loader:1662:18)
+    at Module._compile (node:internal/modules/cjs/loader:1704:20)
+    at Object..js (node:internal/modules/cjs/loader:1895:10)
+    at Module.load (node:internal/modules/cjs/loader:1465:32)
+    at Function._load (node:internal/modules/cjs/loader:1282:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1487:12)
+    at Hook._require.Module.require (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/require-in-the-middle/index.js:101:39)
+    at require (node:internal/modules/helpers:135:16)
+/workspace/server/index.js:2497
+  <truncated__content/>
+  ^
+
+SyntaxError: Unexpected token '<'
+    at wrapSafe (node:internal/modules/cjs/loader:1662:18)
+    at Module._compile (node:internal/modules/cjs/loader:1704:20)
+    at Object..js (node:internal/modules/cjs/loader:1895:10)
+    at Module.load (node:internal/modules/cjs/loader:1465:32)
+    at Function._load (node:internal/modules/cjs/loader:1282:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1487:12)
+    at Hook._require.Module.require (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/require-in-the-middle/index.js:101:39)
+    at require (node:internal/modules/helpers:135:16)
+/workspace/server/index.js:2497
+  <truncated__content/>
+  ^
+
+SyntaxError: Unexpected token '<'
+    at wrapSafe (node:internal/modules/cjs/loader:1662:18)
+    at Module._compile (node:internal/modules/cjs/loader:1704:20)
+    at Object..js (node:internal/modules/cjs/loader:1895:10)
+    at Module.load (node:internal/modules/cjs/loader:1465:32)
+    at Function._load (node:internal/modules/cjs/loader:1282:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1487:12)
+    at Hook._require.Module.require (/home/ubuntu/.nvm/versions/node/v22.16.0/lib/node_modules/pm2/node_modules/require-in-the-middle/index.js:101:39)
+    at require (node:internal/modules/helpers:135:16)
+2025-08-14 10:17:16 +00:00: 🔄 Initializing database connections...
+2025-08-14 10:17:16 +00:00: 🚀 Server listening on port 3000

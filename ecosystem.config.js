@@ -1,7 +1,7 @@
 module.exports = {
   apps: [{
     name: 'rop-reporting',
-    script: 'server/index.js',
+    script: 'server/start.js',
     instances: 'max',
     exec_mode: 'cluster',
     env: {
