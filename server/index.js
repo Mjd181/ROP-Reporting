@@ -12,6 +12,7 @@ const dns = require('dns').promises;
 const net = require('net');
 
 const app = express();
+module.exports = app;
 const PORT = process.env.PORT || 3001;
 
 // Middleware
@@ -2492,5 +2493,15 @@ app.get('/api/search/msisdn', authenticateToken, async (req, res) => {
         timestamp: new Date().toISOString(),
         results: results,
         summary: {
-          totalResults: Object.values(results).reduce((sum, arr) => sum + arr.length, 0),
-  <truncated__content/>
+          totalResults: Object.values(results).reduce((sum, arr) => sum + arr.length, 0)
+        }
+      });
+    } catch (error) {
+      console.error('Error performing MSISDN search:', error);
+      res.status(500).json({ error: 'Failed to perform search' });
+    }
+  } catch (err) {
+    console.error('Request handling error:', err);
+    res.status(500).json({ error: 'Internal server error' });
+  }
+});
